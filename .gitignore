@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Android
+moviebox-android/.gradle/
+moviebox-android/build/
+moviebox-android/app/build/
+moviebox-android/*/build/
+moviebox-android/local.properties
+moviebox-android/.idea/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
